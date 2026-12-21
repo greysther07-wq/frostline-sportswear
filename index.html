@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="FROSTLINE — crafted for dreamers, built for believers. Sportswear for those who move with purpose.">
+    <title>FROSTLINE | Built for the Driven</title>
+    <link rel="stylesheet" href="Frostline/css/style.css">
+</head>
+<body data-page="home">
+    <header class="navbar">
+        <a href="index.html" class="logo" aria-label="Frostline home">
+            <img src="Frostline/images/frostline-logo.png" alt="Frostline">
+        </a>
+
+        <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false">
+            <span></span>
+            <span></span>
+        </button>
+
+        <nav class="nav-links" aria-label="Primary navigation">
+            <a href="index.html" aria-current="page">Home</a>
+            <a href="shop.html">Shop</a>
+            <a href="#about">Our story</a>
+        </nav>
+
+        <div class="header-actions">
+            <a href="shop.html" class="shop-btn">Shop now</a>
+            <button class="cart-trigger" type="button" aria-label="Open shopping cart, 0 items">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.2 11.1a2 2 0 0 0 2 1.6h8.4a2 2 0 0 0 1.9-1.4L22 8H6"></path><circle cx="10" cy="21" r="1"></circle><circle cx="18" cy="21" r="1"></circle></svg>
+                <span>Cart</span>
+                <span class="cart-count" aria-live="polite">0</span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="track-lines" aria-hidden="true"></div>
+            <img class="hero-model" src="Frostline/images/hero-model.jpg" alt="Athlete in training">
+
+            <div class="hero-content">
+                <p class="eyebrow">Performance apparel / Philippines</p>
+                <h1>BUILT FOR THE TRACK.<br><span>MADE FOR THE DRIVEN.</span></h1>
+                <p class="hero-description">
+                    Every stride has a purpose. Every finish line begins with a decision.
+                    Discover FROSTLINE sportswear and find what moves you forward.
+                </p>
+                <a href="shop.html" class="hero-btn">Explore collection <span aria-hidden="true">→</span></a>
+            </div>
+        </section>
+
+        <section class="featured" id="collection">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">Find your next move</p>
+                    <h2>Explore the collection.</h2>
+                </div>
+                <a class="text-link" href="shop.html">Shop all <span aria-hidden="true">→</span></a>
+            </div>
+
+            <div class="category-preview">
+                <a href="shop.html?category=Running" class="category-tile category-running">
+                    <span class="category-number">01 / Run</span>
+                    <span class="category-title">Running</span>
+                    <span class="category-arrow" aria-hidden="true">↗</span>
+                </a>
+                <a href="shop.html?category=Training" class="category-tile category-training">
+                    <span class="category-number">02 / Train</span>
+                    <span class="category-title">Training</span>
+                    <span class="category-arrow" aria-hidden="true">↗</span>
+                </a>
+                <a href="shop.html?category=Shirts" class="category-tile category-shirts">
+                    <span class="category-number">03 / Essentials</span>
+                    <span class="category-title">Shirts & more</span>
+                    <span class="category-arrow" aria-hidden="true">↗</span>
+                </a>
+            </div>
+        </section>
+
+        <section class="promo-banner" aria-label="Frostline campaign">
+            <p class="eyebrow">Your next move starts here</p>
+            <h2>Show up.<br>Move forward.</h2>
+            <a href="shop.html" class="hero-btn">Explore FROSTLINE <span aria-hidden="true">→</span></a>
+        </section>
+
+        <section class="about" id="about">
+            <div class="about-mark" aria-hidden="true">F</div>
+            <div class="about-content">
+                <p class="eyebrow">Our story</p>
+                <h2>Crafted for dreamers.<br>Built for believers.</h2>
+                <p>
+                    FROSTLINE is for people who keep showing up: runners chasing a personal best,
+                    athletes in training, and active people who value comfort and identity in what they wear.
+                </p>
+                <p class="campaign-line">Made for the work behind the win.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer id="contact">
+        <div>
+            <h2>FROSTLINE</h2>
+            <p>Sportswear · Mandaluyong City, Philippines</p>
+        </div>
+        <a href="shop.html">Explore the shop <span aria-hidden="true">→</span></a>
+        <p>© 2026 FROSTLINE. All rights reserved.</p>
+    </footer>
+
+    <div class="cart-backdrop" hidden></div>
+    <aside class="cart-drawer" aria-label="Shopping cart" aria-hidden="true">
+        <div class="cart-heading">
+            <div>
+                <p class="eyebrow">Your selection</p>
+                <h2>Your cart <span class="cart-heading-count">(0)</span></h2>
+            </div>
+            <button class="cart-close" type="button" aria-label="Close shopping cart">×</button>
+        </div>
+        <div class="cart-items"></div>
+        <div class="cart-empty">Your cart is waiting for its first pick.</div>
+        <div class="cart-summary">
+            <p><span>Subtotal</span><strong class="cart-subtotal">₱0.00</strong></p>
+            <small>Sample catalog only. Checkout is not configured.</small>
+        </div>
+    </aside>
+
+    <script src="Frostline/js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore the FROSTLINE sportswear collection.">
+    <title>Shop | FROSTLINE</title>
+    <link rel="stylesheet" href="Frostline/css/style.css">
+</head>
+<body data-page="shop">
+    <header class="navbar">
+        <a href="index.html" class="logo" aria-label="Frostline home">
+            <img src="Frostline/images/frostline-logo.png" alt="Frostline">
+        </a>
+
+        <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false">
+            <span></span>
+            <span></span>
+        </button>
+
+        <nav class="nav-links" aria-label="Primary navigation">
+            <a href="index.html">Home</a>
+            <a href="shop.html" aria-current="page">Shop</a>
+            <a href="index.html#about">Our story</a>
+        </nav>
+
+        <div class="header-actions">
+            <a href="shop.html" class="shop-btn">Shop now</a>
+            <button class="cart-trigger" type="button" aria-label="Open shopping cart, 0 items">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.2 11.1a2 2 0 0 0 2 1.6h8.4a2 2 0 0 0 1.9-1.4L22 8H6"></path><circle cx="10" cy="21" r="1"></circle><circle cx="18" cy="21" r="1"></circle></svg>
+                <span>Cart</span>
+                <span class="cart-count" aria-live="polite">0</span>
+            </button>
+        </div>
+    </header>
+
+    <main class="shop-main">
+        <section class="shop-intro">
+            <p class="eyebrow">FROSTLINE / Shop</p>
+            <h1>Find your next<br><span>move.</span></h1>
+            <p>Explore the collection. Pick the pieces that feel like you.</p>
+        </section>
+
+        <section class="shop-catalog" aria-labelledby="catalog-title">
+            <div class="catalog-heading">
+                <div>
+                    <p class="eyebrow">The collection</p>
+                    <h2 id="catalog-title">Shop all</h2>
+                </div>
+                <p class="catalog-notice">Sample products, prices and sizes — confirm actual inventory before publishing.</p>
+            </div>
+
+            <div class="shop-controls">
+                <label class="search-control">
+                    <span class="visually-hidden">Search products</span>
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg>
+                    <input type="search" id="product-search" placeholder="Search products" autocomplete="off">
+                </label>
+
+                <label class="select-control">
+                    <span class="visually-hidden">Filter by category</span>
+                    <select id="category-filter">
+                        <option value="all">All categories</option>
+                        <option value="Running">Running</option>
+                        <option value="Training">Training</option>
+                        <option value="Compression Wear">Compression Wear</option>
+                        <option value="Shirts">Shirts</option>
+                        <option value="Shorts">Shorts</option>
+                    </select>
+                </label>
+
+                <label class="select-control sort-control">
+                    <span class="visually-hidden">Sort by price</span>
+                    <select id="price-sort">
+                        <option value="featured">Featured</option>
+                        <option value="low">Price: low to high</option>
+                        <option value="high">Price: high to low</option>
+                    </select>
+                </label>
+            </div>
+
+            <p class="catalog-result" id="catalog-result" aria-live="polite"></p>
+            <div class="shop-grid" id="shop-grid"></div>
+            <p class="catalog-empty" id="catalog-empty" hidden>No products match those filters. Try another search.</p>
+            <p class="shop-status" id="shop-status" role="status" aria-live="polite"></p>
+        </section>
+    </main>
+
+    <footer id="contact">
+        <div>
+            <h2>FROSTLINE</h2>
+            <p>Sportswear · Mandaluyong City, Philippines</p>
+        </div>
+        <a href="index.html#about">Our story <span aria-hidden="true">→</span></a>
+        <p>© 2026 FROSTLINE. All rights reserved.</p>
+    </footer>
+
+    <div class="cart-backdrop" hidden></div>
+    <aside class="cart-drawer" aria-label="Shopping cart" aria-hidden="true">
+        <div class="cart-heading">
+            <div>
+                <p class="eyebrow">Your selection</p>
+                <h2>Your cart <span class="cart-heading-count">(0)</span></h2>
+            </div>
+            <button class="cart-close" type="button" aria-label="Close shopping cart">×</button>
+        </div>
+        <div class="cart-items"></div>
+        <div class="cart-empty">Your cart is waiting for its first pick.</div>
+        <div class="cart-summary">
+            <p><span>Subtotal</span><strong class="cart-subtotal">₱0.00</strong></p>
+            <small>Sample catalog only. Checkout is not configured.</small>
+        </div>
+    </aside>
+
+    <script src="Frostline/js/script.js"></script>
+</body>
+</html>
